@@ -9,7 +9,7 @@ import { useRouter } from "expo-router";
             <Text style={styles.mainTitle}>หน้าแรก</Text>
             <Button title="ไปหน้า 2" onPress={() => router.navigate('/square')}/>
         </View>
-    )
+    ) 
  }
 
  const styles = StyleSheet.create({
@@ -22,5 +22,6 @@ import { useRouter } from "expo-router";
     mainTitle:{
         fontSize:50,
         fontWeight:"700"
+        
     }
  })
